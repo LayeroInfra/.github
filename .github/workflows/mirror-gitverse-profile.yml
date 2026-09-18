@@ -1,0 +1,38 @@
+name: Mirror org profile to GitVerse
+
+# README организации един для GitHub и GitVerse. Источник — profile/README.md
+# здесь; GitVerse показывает профиль организации из репозитория
+# layero/.gitverse, файл profile/README.MD. Секреты организации GitHub:
+# GITVERSE_LOGIN и GITVERSE_TOKEN (см. README LayeroInfra/layero-agents,
+# раздел «Где Layero представлен»).
+
+on:
+  push:
+    branches: [main]
+    paths: ['profile/README.md', '.github/workflows/mirror-gitverse-profile.yml']
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITVERSE_LOGIN: ${{ secrets.GITVERSE_LOGIN }}
+      GITVERSE_TOKEN: ${{ secrets.GITVERSE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push profile/README.MD to gitverse.ru/layero/.gitverse
+        run: |
+          if [ -z "$GITVERSE_TOKEN" ] || [ -z "$GITVERSE_LOGIN" ]; then
+            echo "::notice::GITVERSE_LOGIN/GITVERSE_TOKEN не заданы — профиль на GitVerse не обновлён"; exit 0
+          fi
+          curl -sS -o /dev/null -w 'create: %{http_code}\n' -X POST "https://api.gitverse.ru/orgs/layero/repos" \
+            -H "Authorization: Bearer $GITVERSE_TOKEN" \
+            -H "Accept: application/vnd.gitverse.object+json;version=1" \
+            -H "Content-Type: application/json" \
+            -d '{"name":".gitverse","private":false,"description":"Профиль организации Layero на GitVerse (зеркало github.com/LayeroInfra/.github)"}' || true
+          rm -rf /tmp/gv && mkdir -p /tmp/gv/profile && cp profile/README.md /tmp/gv/profile/README.MD
+          cd /tmp/gv && git init -q -b main && git config user.name layero-bot && git config user.email noreply@layero.ru
+          git add -A && git commit -qm "Профиль организации: README из github.com/LayeroInfra/.github ($GITHUB_SHA)"
+          git push --force "https://${GITVERSE_LOGIN}:${GITVERSE_TOKEN}@gitverse.ru/layero/.gitverse.git" HEAD:refs/heads/main
+          echo "профиль обновлён: https://gitverse.ru/layero"
