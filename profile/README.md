@@ -20,7 +20,7 @@ alternative to Vercel and Netlify for the Russian market.</sub>
 | Ситуация | Путь |
 |---|---|
 | Код в репозитории на GitHub, GitVerse, GitLab, GitFlic или SourceCraft | Подключите его в панели или `npx layero@latest projects create --repo <provider>:<owner/repo>`. Дальше push в ветку — превью, push в `main` — прод. |
-| Папка с кодом, репозиторий не нужен | `npx layero@latest deploy` — CLI отправляет каталог, платформа собирает и печатает адрес. Без аккаунта: `deploy --claim` даёт сайт на 72 часа, забрать его можно позже. |
+| Папка с кодом, репозиторий не нужен | `npx layero@latest deploy` — CLI отправляет каталог, платформа собирает и печатает адрес. Без аккаунта: `deploy --claim` публикует статический сайт или SPA на один час; ссылка для переноса в аккаунт приходит в ответе CLI. |
 | Из AI‑агента | Один навык и один MCP‑сервер для любого клиента: `npx skills add LayeroInfra/layero-agents`, `npx -y add-mcp https://mcp.layero.ru/mcp`. Документация: [docs.layero.ru/agents](https://docs.layero.ru/agents/). |
 
 ## Код
@@ -47,8 +47,7 @@ Layero рассчитан на то, что деплоем управляет а
 
 - Навык в любой агент: `npx skills add LayeroInfra/layero-agents`.
 - MCP‑сервер в любой клиент: `npx -y add-mcp https://mcp.layero.ru/mcp`
-  (Streamable HTTP, вход через OAuth, для CI — `LAYERO_TOKEN`). 34
-  инструмента: проект из репозитория с первой сборкой, публикация статики,
+  (Streamable HTTP, вход через OAuth, для CI — `LAYERO_TOKEN`). Инструменты: проект из репозитория с первой сборкой, публикация статики,
   окружения, логи и откат, домены, env, аналитика, Data API. Поиск по
   документации работает без входа.
 - CLI для агентов: `npx layero@latest deploy --json` — построчные
@@ -93,7 +92,7 @@ An alternative to Vercel and Netlify for the Russian market.
 | Situation | Path |
 |---|---|
 | Code lives in a repository on GitHub, GitVerse, GitLab, GitFlic or SourceCraft | Connect it in the dashboard or run `npx layero@latest projects create --repo <provider>:<owner/repo>`. From then on a push to a branch is a preview, a push to `main` is production. |
-| A folder with code, no repository needed | `npx layero@latest deploy` — the CLI ships the directory, the platform builds it and prints the address. No account yet: `deploy --claim` gives a site for 72 hours that a person can claim later. |
+| A folder with code, no repository needed | `npx layero@latest deploy` — the CLI ships the directory, the platform builds it and prints the address. No account yet: `deploy --claim` publishes a static site or SPA for one hour; the CLI returns a link for a person to keep it in their account. |
 | From an AI agent | One skill and one MCP server for any client: `npx skills add LayeroInfra/layero-agents`, `npx -y add-mcp https://mcp.layero.ru/mcp`. Docs: [docs.layero.ru/en/agents](https://docs.layero.ru/en/agents/). |
 
 ### Code
@@ -120,7 +119,7 @@ checked against it.
 
 - The skill into any agent: `npx skills add LayeroInfra/layero-agents`.
 - The MCP server into any client: `npx -y add-mcp https://mcp.layero.ru/mcp`
-  (Streamable HTTP, OAuth sign-in, `LAYERO_TOKEN` for CI). 34 tools: a
+  (Streamable HTTP, OAuth sign-in, `LAYERO_TOKEN` for CI). Tools: a
   project from a repository with its first build, static publishing,
   environments, logs and rollback, domains, env vars, analytics, Data API.
   Docs search works without signing in.
