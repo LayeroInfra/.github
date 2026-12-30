@@ -11,7 +11,7 @@ repository, upload a local project or deploy from your AI coding assistant.
 - [Compute](https://docs.layero.ru/en/runtime/modes/) — let an HTTP service sleep when idle or choose paid Always On for bots and background workers.
 - [Data](https://layero.ru/en/data-api) — PostgreSQL, Data API, authentication and file storage.
 - [CI/CD](https://docs.layero.ru/en/cli/github-actions/) — automated builds, branch previews, rollbacks and GitHub Actions deployments.
-- [AI agents](https://docs.layero.ru/en/agents/) — MCP, CLI and agent skills for Cursor, Claude Code and Codex.
+- [AI agents](https://docs.layero.ru/en/agents/) — MCP, CLI and agent skills for Cursor, Claude Code, Codex and Gemini CLI.
 
 Cloud functions (TypeScript and Python) and managed CI runners are in a limited pilot.
 Hosting is in Russia. Documentation is available in English and Russian.
@@ -48,6 +48,9 @@ Organization on GitVerse: [gitverse.ru/layero](https://gitverse.ru/layero).
 
 ## For AI agents
 
+[Install in VS Code, Codex, Claude Code, Cursor or Gemini CLI](https://github.com/LayeroInfra/layero-agents#install) ·
+[See example requests](https://www.mcpchannel.ai/discover/layero)
+
 Layero assumes an agent drives the deploy. There is one source of rules — the
 `layero` skill in `layero-agents`; everything else is generated from it or
 checked against it.
@@ -73,9 +76,13 @@ npm [`layero`](https://www.npmjs.com/package/layero) ·
 [skills.sh](https://skills.sh/LayeroInfra/layero-agents) ·
 [Product Radar](https://productradar.ru/product/layero/) ·
 [Glama](https://glama.ai/mcp/connectors/ru.layero/layero) ·
-[cursor.directory](https://cursor.directory/plugins/layero) ·
+[Grok Build Directory](https://grok-build.directory/plugins/layero) ·
+[Agent-Skills.md](https://agent-skills.md/skills/LayeroInfra/layero-agents/layero) ·
+[Awesome Skills](https://www.awesomeskills.dev/en/skill/layero-agents-layero) ·
+[MCP Channel](https://www.mcpchannel.ai/skills/layero) ·
+[Product Hunt](https://www.producthunt.com/products/layero) ·
 [GitHub Marketplace](https://github.com/marketplace/actions/deploy-to-layero).
-The full list of addresses is kept in the README of `layero-agents`.
+[All public listings](https://github.com/LayeroInfra/layero-agents#где-layero-представлен)
 
 Support: [docs.layero.ru/en/contacts](https://docs.layero.ru/en/contacts/).
 
@@ -92,9 +99,9 @@ Support: [docs.layero.ru/en/contacts](https://docs.layero.ru/en/contacts/).
 - [Режимы работы](https://docs.layero.ru/runtime/modes/) — API может засыпать при простое. Для ботов и воркеров есть платный режим «Всегда включено».
 - [Данные](https://layero.ru/data-api) — PostgreSQL, Data API, авторизация пользователей и хранилище файлов.
 - [CI/CD](https://docs.layero.ru/cli/github-actions/) — автоматические сборки, превью веток, откат и деплой из GitHub Actions.
-- [ИИ-агенты](https://docs.layero.ru/agents/) — MCP, CLI и навыки для Cursor, Claude Code и Codex.
+- [ИИ-агенты](https://docs.layero.ru/agents/) — MCP, CLI и навыки для Cursor, Claude Code, Codex и Gemini CLI.
 
-Облачные функции на TypeScript и Python и раннеры CI доступны участникам закрытого пилота.
+Облачные функции на TypeScript и Python, а также раннеры CI доступны участникам закрытого пилота.
 Серверы в России, оплата в рублях.
 
 Чтобы опубликовать проект, запустите в его папке `npx layero@latest deploy`.
@@ -131,6 +138,9 @@ Support: [docs.layero.ru/en/contacts](https://docs.layero.ru/en/contacts/).
 
 ## Для AI‑агентов
 
+[Установка в VS Code, Codex, Claude Code, Cursor и Gemini CLI](https://github.com/LayeroInfra/layero-agents#установка) ·
+[Примеры запросов](https://www.mcpchannel.ai/discover/layero)
+
 Layero рассчитан на то, что деплоем управляет агент. Источник правил один —
 навык `layero` в репозитории `layero-agents`; всё остальное из него
 генерируется или проверяется гейтом.
@@ -155,8 +165,12 @@ npm [`layero`](https://www.npmjs.com/package/layero) ·
 [skills.sh](https://skills.sh/LayeroInfra/layero-agents) ·
 [Product Radar](https://productradar.ru/product/layero/) ·
 [Glama](https://glama.ai/mcp/connectors/ru.layero/layero) ·
-[cursor.directory](https://cursor.directory/plugins/layero) ·
+[Grok Build Directory](https://grok-build.directory/plugins/layero) ·
+[Agent-Skills.md](https://agent-skills.md/skills/LayeroInfra/layero-agents/layero) ·
+[Awesome Skills](https://www.awesomeskills.dev/en/skill/layero-agents-layero) ·
+[MCP Channel](https://www.mcpchannel.ai/skills/layero) ·
+[Product Hunt](https://www.producthunt.com/products/layero) ·
 [GitHub Marketplace](https://github.com/marketplace/actions/deploy-to-layero).
-Полный список адресов ведётся в README репозитория `layero-agents`.
+[Все публичные площадки Layero](https://github.com/LayeroInfra/layero-agents#где-layero-представлен)
 
 Поддержка: [docs.layero.ru/contacts](https://docs.layero.ru/contacts/).
