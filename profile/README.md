@@ -84,6 +84,9 @@ npm [`layero`](https://www.npmjs.com/package/layero) ·
 [Agent-Skills.md](https://agent-skills.md/skills/LayeroInfra/layero-agents/layero) ·
 [Awesome Skills](https://www.awesomeskills.dev/en/skill/layero-agents-layero) ·
 [MCP Channel](https://www.mcpchannel.ai/skills/layero) ·
+[Awesome MCP Servers](https://mcpservers.org/servers/docs-layero-ru-en-agents) ·
+[Context7](https://context7.com/layeroinfra/layero-docs) ·
+[DeepWiki](https://deepwiki.com/LayeroInfra/examples) ·
 [Product Hunt](https://www.producthunt.com/products/layero) ·
 [GitHub Marketplace](https://github.com/marketplace/actions/deploy-to-layero).
 [All public listings](https://github.com/LayeroInfra/layero-agents#где-layero-представлен)
@@ -177,6 +180,9 @@ npm [`layero`](https://www.npmjs.com/package/layero) ·
 [Agent-Skills.md](https://agent-skills.md/skills/LayeroInfra/layero-agents/layero) ·
 [Awesome Skills](https://www.awesomeskills.dev/en/skill/layero-agents-layero) ·
 [MCP Channel](https://www.mcpchannel.ai/skills/layero) ·
+[Awesome MCP Servers](https://mcpservers.org/servers/docs-layero-ru-en-agents) ·
+[Context7](https://context7.com/layeroinfra/layero-docs) ·
+[DeepWiki](https://deepwiki.com/LayeroInfra/examples) ·
 [Product Hunt](https://www.producthunt.com/products/layero) ·
 [GitHub Marketplace](https://github.com/marketplace/actions/deploy-to-layero).
 [Все публичные площадки Layero](https://github.com/LayeroInfra/layero-agents#где-layero-представлен)
