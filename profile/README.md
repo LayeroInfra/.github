@@ -7,18 +7,22 @@ English · [Русский](#layero-на-русском)
 Layero hosts websites, APIs, bots and full-stack applications. Connect a Git
 repository, upload a local project or deploy from your AI coding assistant.
 
-- [Hosting](https://layero.ru/en/apps) — static sites, server-side rendering, Node.js, Python and custom Dockerfiles.
+- [Hosting](https://layero.ru/en/apps?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=en_apps) — static sites, server-side rendering, Node.js, Python and custom Dockerfiles.
 - [Compute](https://docs.layero.ru/en/runtime/modes/) — let an HTTP service sleep when idle or choose paid Always On for bots and background workers.
-- [Data](https://layero.ru/en/data-api) — PostgreSQL, Data API, authentication and file storage.
+- [Data](https://layero.ru/en/data-api?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=en_data-api) — PostgreSQL, Data API, authentication and file storage.
 - [CI/CD](https://docs.layero.ru/en/cli/github-actions/) — automated builds, branch previews, rollbacks and GitHub Actions deployments.
 - [AI agents](https://docs.layero.ru/en/agents/) — MCP, CLI and agent skills for Cursor, Claude Code, Codex and Gemini CLI.
 
 Cloud functions (TypeScript and Python) and managed CI runners are in a limited pilot.
 Hosting is in Russia. Documentation is available in English and Russian.
 
+[Deploy a project](https://app.layero.ru/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=en_deploy) ·
+[Host an online store](https://layero.ru/en/ecommerce?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=en_store) ·
+[Explore a multiplayer quiz built with the Data API](https://github.com/LayeroInfra/examples/tree/main/quiz-bigshow)
+
 From your project directory, run `npx layero@latest deploy`.
 
-🌐 [layero.ru](https://layero.ru) · 📚 [docs.layero.ru/en](https://docs.layero.ru/en/) · 🚀 [app.layero.ru](https://app.layero.ru) · 📡 [status.layero.app](https://status.layero.app) · 💬 [t.me/layero_ru](https://t.me/layero_ru)
+🌐 [layero.ru/en](https://layero.ru/en/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=en_home) · 📚 [docs.layero.ru/en](https://docs.layero.ru/en/) · 📡 [status.layero.app](https://status.layero.app) · 💬 [t.me/layero_ru](https://t.me/layero_ru)
 
 ## Three ways to publish
 
@@ -95,18 +99,22 @@ Support: [docs.layero.ru/en/contacts](https://docs.layero.ru/en/contacts/).
 Запускайте сайты, API, ботов и приложения с базой данных. Подключите
 репозиторий, загрузите папку с кодом или поручите деплой ИИ-агенту.
 
-- [Хостинг](https://layero.ru/apps) — статические сайты, SSR, Node.js, Python и свой Dockerfile.
+- [Хостинг](https://layero.ru/apps?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=ru_apps) — статические сайты, SSR, Node.js, Python и свой Dockerfile.
 - [Режимы работы](https://docs.layero.ru/runtime/modes/) — API может засыпать при простое. Для ботов и воркеров есть платный режим «Всегда включено».
-- [Данные](https://layero.ru/data-api) — PostgreSQL, Data API, авторизация пользователей и хранилище файлов.
+- [Данные](https://layero.ru/data-api?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=ru_data-api) — PostgreSQL, Data API, авторизация пользователей и хранилище файлов.
 - [CI/CD](https://docs.layero.ru/cli/github-actions/) — автоматические сборки, превью веток, откат и деплой из GitHub Actions.
 - [ИИ-агенты](https://docs.layero.ru/agents/) — MCP, CLI и навыки для Cursor, Claude Code, Codex и Gemini CLI.
 
 Облачные функции на TypeScript и Python, а также раннеры CI доступны участникам закрытого пилота.
 Серверы в России, оплата в рублях.
 
+[Создать проект](https://app.layero.ru/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=ru_deploy) ·
+[Разместить интернет-магазин](https://layero.ru/ecommerce?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=ru_store) ·
+[Посмотреть код викторины на Data API](https://github.com/LayeroInfra/examples/tree/main/quiz-bigshow)
+
 Чтобы опубликовать проект, запустите в его папке `npx layero@latest deploy`.
 
-🌐 [layero.ru](https://layero.ru) · 📚 [docs.layero.ru](https://docs.layero.ru) · 🚀 [app.layero.ru](https://app.layero.ru) · 📡 [status.layero.app](https://status.layero.app) · 💬 [t.me/layero_ru](https://t.me/layero_ru)
+🌐 [layero.ru](https://layero.ru/?utm_source=github&utm_medium=referral&utm_campaign=org_profile&utm_content=ru_home) · 📚 [docs.layero.ru](https://docs.layero.ru) · 📡 [status.layero.app](https://status.layero.app) · 💬 [t.me/layero_ru](https://t.me/layero_ru)
 
 ---
 

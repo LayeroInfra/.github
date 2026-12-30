@@ -1,7 +1,7 @@
 name: Mirror org profile to GitVerse
 
 # README организации един для GitHub и GitVerse. Источник — profile/README.md
-# здесь; GitVerse показывает профиль организации из репозитория
+# здесь. В копии меняется только utm_source. Профиль GitVerse хранится в
 # layero/.gitverse, файл profile/README.MD. Секреты организации GitHub:
 # GITVERSE_LOGIN и GITVERSE_TOKEN (см. README LayeroInfra/layero-agents,
 # раздел «Где Layero представлен»).
@@ -26,13 +26,22 @@ jobs:
           if [ -z "$GITVERSE_TOKEN" ] || [ -z "$GITVERSE_LOGIN" ]; then
             echo "::notice::GITVERSE_LOGIN/GITVERSE_TOKEN не заданы — профиль на GitVerse не обновлён"; exit 0
           fi
-          curl -sS -o /dev/null -w 'create: %{http_code}\n' -X POST "https://api.gitverse.ru/orgs/layero/repos" \
-            -H "Authorization: Bearer $GITVERSE_TOKEN" \
-            -H "Accept: application/vnd.gitverse.object+json;version=1" \
-            -H "Content-Type: application/json" \
-            -d '{"name":".gitverse","private":false,"description":"Профиль организации Layero на GitVerse (зеркало github.com/LayeroInfra/.github)"}' || true
-          rm -rf /tmp/gv && mkdir -p /tmp/gv/profile && cp profile/README.md /tmp/gv/profile/README.MD
-          cd /tmp/gv && git init -q -b main && git config user.name layero-bot && git config user.email noreply@layero.ru
-          git add -A && git commit -qm "Профиль организации: README из github.com/LayeroInfra/.github ($GITHUB_SHA)"
-          git push --force "https://${GITVERSE_LOGIN}:${GITVERSE_TOKEN}@gitverse.ru/layero/.gitverse.git" HEAD:refs/heads/main
-          echo "профиль обновлён: https://gitverse.ru/layero"
+          set -euo pipefail
+          mirror="$(mktemp -d)"
+          export GIT_TERMINAL_PROMPT=0
+          git clone -q --single-branch --branch main --depth 1 https://gitverse.ru/layero/.gitverse.git "$mirror"
+          sed 's/?utm_source=github&/?utm_source=gitverse\&/g' profile/README.md > "$mirror/profile/README.MD"
+          cd "$mirror"
+          if git diff --quiet -- profile/README.MD; then
+            echo "Профиль GitVerse уже актуален"
+            exit 0
+          fi
+          git config user.name layero-bot
+          git config user.email noreply@layero.ru
+          git add -- profile/README.MD
+          git commit -qm "Профиль организации из github.com/LayeroInfra/.github ($GITHUB_SHA)"
+          # Keep credentials out of the remote URL and preserve concurrent commits.
+          git -c credential.helper= \
+            -c 'credential.helper=!f() { if test "$1" = get; then printf "username=%s\npassword=%s\n" "$GITVERSE_LOGIN" "$GITVERSE_TOKEN"; fi; }; f' \
+            push origin HEAD:refs/heads/main
+          echo "Профиль обновлён на https://gitverse.ru/layero"
